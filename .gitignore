@@ -1,0 +1,26 @@
+# 编译产物 / 缓存
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# 本地运行时会生成的东西（绝对不要提交：里面有登录令牌）
+data/
+providers/session.json
+*.log
+*.out
+*.err
+url.txt
+server.pid
+stacks.log
+
+# 下载下来的文件
+downloads/*
+!downloads/.gitkeep
+
+# 编辑器
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
